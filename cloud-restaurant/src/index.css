@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+/* Modern, clean background */
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #1f1f1f;
+}
+
+/* Modern card style */
+.glass-card {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* Neutral title helper */
+.neon-title { font-weight: 600; color: #1f1f1f; text-shadow: none; }
